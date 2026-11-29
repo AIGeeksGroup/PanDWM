@@ -27,9 +27,9 @@ Panoramas are named by timestamp; every RGB timestamp has a matching `bbox` and 
 | Box and map conditions (train and validation) | same repository, `bbox/` and `hdmap/` | 201 shards each, 52.9 GB together, 200,644 frames each |
 | Validation panoramas | [`zeyuren2002/nuscene_360_val`](https://huggingface.co/datasets/zeyuren2002/nuscene_360_val), `rgb.tar` | 46.2 GB, 35,364 frames |
 | Train index | [`Arlolo0/OmniNWM`](https://huggingface.co/Arlolo0/OmniNWM), revision `223f11f1728b7147ad115ca1aa45d85f3fe2a442`, `pickle/nuscenes_interp_12Hz_infos_train_with_bid_caption.pkl` | SHA-256 `cf4da7995c68a356a7604790c92d6c50d6458281c75948a11ff33ec9cfca399e` |
-| Validation index | TODO: release location | 341,967,258 bytes, SHA-256 `66aa82b0d766ed4766a22526a372a4a1ee94d021319802adcc65c273f2e41dd4`; 35,364 frames of 150 scenes |
+| Validation index | [`AIGeeksGroup/PanDWM`](https://huggingface.co/AIGeeksGroup/PanDWM), `data/nuscenes_interp_12Hz_infos_val_with_bid_caption.pkl` | 341,967,258 bytes, SHA-256 `66aa82b0d766ed4766a22526a372a4a1ee94d021319802adcc65c273f2e41dd4`; 35,364 frames of 150 scenes |
 
-The validation index used for every reported number differs from the public file of the same name in `Arlolo0/OmniNWM` (347,419,822 bytes). Use the file with the checksum above.
+The validation index used for every reported number differs from the public file of the same name in `Arlolo0/OmniNWM` (347,419,822 bytes) only in the per-frame `description` text, which enters the text prompt; frames, calibrations, ego poses and 3D boxes are identical. Use the file with the checksum above to reproduce the reported numbers.
 
 Each index entry holds the six camera calibrations, the ego pose, the 12 Hz interpolated 3D boxes with instance ids, the location and a text caption.
 

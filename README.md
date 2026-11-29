@@ -70,7 +70,7 @@ Many other scripts in these folders are development diagnostics; the entry point
 PanDWM uses the [nuScenes](https://www.nuscenes.org/) dataset (train 700 scenes, validation 150 scenes). Panoramas, condition images and 12 Hz index files are prepared as follows; details and checksums are in [docs/data.md](docs/data.md).
 
 1. **Panoramas and conditions.** The panoramic bands (`rgb/`) and the stitched 3D-box and HD-map conditions (`bbox/`, `hdmap/`) come from the preprocessed releases [`zeyuren2002/nuscene-360_train`](https://huggingface.co/datasets/zeyuren2002/nuscene-360_train) (revision `72a55450`) and [`zeyuren2002/nuscene_360_val`](https://huggingface.co/datasets/zeyuren2002/nuscene_360_val).
-2. **12 Hz index files.** Training uses `nuscenes_interp_12Hz_infos_train_with_bid_caption.pkl` from [`Arlolo0/OmniNWM`](https://huggingface.co/Arlolo0/OmniNWM) (revision `223f11f1`). Evaluation uses our copy of `nuscenes_interp_12Hz_infos_val_with_bid_caption.pkl` (SHA-256 `66aa82b0…`), which differs from the public file of the same name. TODO: release location.
+2. **12 Hz index files.** Training uses `nuscenes_interp_12Hz_infos_train_with_bid_caption.pkl` from [`Arlolo0/OmniNWM`](https://huggingface.co/Arlolo0/OmniNWM) (revision `223f11f1`). Evaluation uses our copy of `nuscenes_interp_12Hz_infos_val_with_bid_caption.pkl` (SHA-256 `66aa82b0…`), which differs from the public file of the same name only in the text descriptions; download it from [`AIGeeksGroup/PanDWM`](https://huggingface.co/AIGeeksGroup/PanDWM) (`data/`).
 3. **Evaluation clips.** The clip lists are in `pandwm_code/eval/`:
 
 | Set | Clips | Manifest |
